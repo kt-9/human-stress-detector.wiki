@@ -6,7 +6,7 @@
 
 Start testing human path detector & human pose detector
 
-**02/15/15 - Testing finishes of the human path detector & human pose detector
+**02/15/15** - Finishes testing of the human path detector & human pose detector
 
 
 
