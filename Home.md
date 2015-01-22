@@ -11,7 +11,7 @@ The goals of this project: Build a system, which
 ## Site map:
 
 * [Project log](https://github.com/kt-9/human-stress-detector/wiki/Log)
-* Bibliography
+* [Bibliography](https://github.com/kt-9/human-stress-detector/wiki/Bibliography)
 
 
 
