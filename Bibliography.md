@@ -23,3 +23,7 @@ Continues work done in previos papers of Yang, Yi, and Deva Ramanan. Improves th
 ###### 6. Eichner, Marcin, et al. "2d articulated human pose estimation and retrieval in (almost) unconstrained still images." International Journal of Computer Vision 99.2 (2012): 190-214.
 
 Paper based on the algorithm developed by Yang, Yi, and Deva Ramanan with additional improvements. Has an open source implementation. Developed in Matlab and available at <http://groups.inf.ed.ac.uk/calvin/articulated_human_pose_estimation_code/> (**Checked**, working, although needs adaptation with newer versions of matlab)
+
+###### 7. Andriluka, Mykhaylo, Stefan Roth, and Bernt Schiele. "Pictorial structures revisited: People detection and articulated pose estimation." Computer Vision and Pattern Recognition, 2009. CVPR 2009. IEEE Conference on. IEEE, 2009.
+
+Paper desribes improved version of limbs detector based on pictorial structures. Also source code and training datasets are available [here](http://www.mpi-inf.mpg.de/departments/computer-vision-and-multimodal-computing/research/people-detection-pose-estimation-and-tracking/pictorial-structures-revisited-people-dectection-and-articulated-pose-estimation/) (**Checked**, not working, too old version of Matlab & Google protocol buffers)
