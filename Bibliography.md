@@ -2,11 +2,15 @@
 
 Hog human detector:
 
-###### 1. Dalal, Navneet, and Bill Triggs. "Histograms of oriented gradients for human detection." Computer Vision and Pattern Recognition, 2005. CVPR 2005. IEEE Computer Society Conference on. Vol. 1. IEEE, 2005.
+###### * Aggarwal, J.K.; Cai, Q., "Human motion analysis: a review," Nonrigid and Articulated Motion Workshop, 1997. Proceedings., IEEE , vol., no., pp.90,102, 16 Jun 1997 doi: 10.1109/NAMW.1997.609859 
+
+A survey paper describing main approaches to modeling human motions from 2D images.
+
+###### * Dalal, Navneet, and Bill Triggs. "Histograms of oriented gradients for human detection." Computer Vision and Pattern Recognition, 2005. CVPR 2005. IEEE Computer Society Conference on. Vol. 1. IEEE, 2005.
 
 Paper describes method to track the position of human body in an image. Uses trained SVM for detection. Implemented in OpenCV library. <http://docs.opencv.org/modules/gpu/doc/object_detection.html>(**Checked**, implemented)
 
-###### 2. Felzenszwalb, Pedro F., and Daniel P. Huttenlocher. "Pictorial structures for object recognition." International Journal of Computer Vision 61.1 (2005): 55-79.
+###### * Felzenszwalb, Pedro F., and Daniel P. Huttenlocher. "Pictorial structures for object recognition." International Journal of Computer Vision 61.1 (2005): 55-79.
 
 Paper approach to the problem of object detection and specifically for human bodies. It considers the body as a collection of parts with some of them having connection between each other. This imposes addition constraint on the solution space and provides greater accuracy.
 
