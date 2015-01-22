@@ -2,7 +2,7 @@
 
 ###### 1. Aggarwal, J.K.; Cai, Q., "Human motion analysis: a review," Nonrigid and Articulated Motion Workshop, 1997. Proceedings., IEEE , vol., no., pp.90,102, 16 Jun 1997 doi: 10.1109/NAMW.1997.609859 
 
-A survey paper describing main approaches to modeling human motions from 2D images.
+    A survey paper describing main approaches to modeling human motions from 2D images.
 
 ###### 2. Dalal, Navneet, and Bill Triggs. "Histograms of oriented gradients for human detection." Computer Vision and Pattern Recognition, 2005. CVPR 2005. IEEE Computer Society Conference on. Vol. 1. IEEE, 2005.
 
