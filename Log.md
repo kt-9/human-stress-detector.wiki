@@ -3,14 +3,18 @@
 #### This is the project log, where you can track the major and minor improvements. 
 
 **01/22/2015** A good list of datasets for pedestrians: <https://www.cs.utexas.edu/~chaoyeh/web_action_data/dataset_list.html>
+
 **TODO** Download videos for testing of path detection.
 
-**01/22/2015** Found a list of datasets for pedestrians: <https://www.cs.utexas.edu/~chaoyeh/web_action_data/dataset_list.html>
+**01/22/2015** Found a list of datasets for pedestrians:  <
+<https://www.cs.utexas.edu/~chaoyeh/web_action_data/dataset_list.html>
+
 **TODO** Download videos for testing of path detection.
 
 **01/15/2015** [This](http://www.mpi-inf.mpg.de/departments/computer-vision-and-multimodal-computing/research/people-detection-pose-estimation-and-tracking/pictorial-structures-revisited-people-dectection-and-articulated-pose-estimation/) does not work because it was built on of very old version of matlab & Google protocol buffers.
 
 Found and read paper for the open source human pose estimation software [here](http://www.mpi-inf.mpg.de/departments/computer-vision-and-multimodal-computing/research/people-detection-pose-estimation-and-tracking/pictorial-structures-revisited-people-dectection-and-articulated-pose-estimation/)
+
 **TODO:** Install Matlab
 
 **01/13/2015** Started looking for a human pose estimation algorithms. Incentive: if we can track the limbs, the path can be estimated from the position of the legs/torso/head.
