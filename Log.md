@@ -1,6 +1,6 @@
 ## This is the project log, where you can track the major and minor improvements.
 
-**01/22/2015** Some useful link on how to improve the accuracy of HOG descriptors and train SVM classifier for it by yourself: <http://stackoverflow.com/questions/26607418/improving-accuracy-opencv-hog-people-detector>
+**01/25/2015** Some useful link on how to improve the accuracy of HOG descriptors and train SVM classifier for it by yourself: <http://stackoverflow.com/questions/26607418/improving-accuracy-opencv-hog-people-detector>
 
 **01/22/2015** A good list of datasets for pedestrians: <https://www.cs.utexas.edu/~chaoyeh/web_action_data/dataset_list.html>
 
