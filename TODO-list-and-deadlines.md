@@ -1,6 +1,6 @@
 ### Deadlines and TODO list
 
-**01/26/2015** Finish human path detector: add tracking of curvature of the path and add tool to distinguish multiple instances of humans on the video.
+**01/28/2015** Human path detector: Work on accuracy & add tool to analyze curvature of path.
 
 **01/30/2015** Adapt Calvin human pose detector or <Discriminatively trained deformable part models> parts detecting software for videos. 
 
@@ -14,6 +14,9 @@ Start testing human path detector & human pose detector
 
 ***
 ### Done:
+
+**01/25/2015** Finish human path detector: add tracking of curvature of the path and add tool to distinguish multiple instances of humans on the video.
+
 * Implement body detector (HOG based)
 * Implement body path tracker (HOG based)
 * Test Calvin human pose detector at <http://groups.inf.ed.ac.uk/calvin/articulated_human_pose_estimation_code/>
