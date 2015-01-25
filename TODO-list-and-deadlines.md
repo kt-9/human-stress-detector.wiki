@@ -13,7 +13,7 @@ Start testing human path detector & human pose detector
 ***
 ### Done:
 
-**01/25/2015** Finish human path detector: add tracking of curvature of the path and add tool to distinguish multiple instances of humans on the video.
+* **01/25/2015** Finish human path detector: add tracking of curvature of the path and add tool to distinguish multiple instances of humans on the video.
 
 * Implement body detector (HOG based)
 * Implement body path tracker (HOG based)
