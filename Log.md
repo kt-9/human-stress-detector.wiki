@@ -1,5 +1,7 @@
 ## This is the project log, where you can track the major and minor improvements.
 
+**01/27/2015 TODO:** Test this <http://www.iai.uni-bonn.de/~gall/projects/ARforPose/ARforPose.html>
+
 **01/26/2015** Human pose detection software based on pictorial structures <https://github.com/leonid-pishchulin/partapp>. Paper: 
 
 Leonid Pishchulin, Micha Andriluka, Peter Gehler and Bernt Schiele Strong Appearance and Expressive Spatial Models for Human Pose Estimation In IEEE International Conference on Computer Vision (ICCV'13), Sydney, Australia, December 2013
