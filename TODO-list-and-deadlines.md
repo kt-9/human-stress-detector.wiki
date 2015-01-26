@@ -1,4 +1,4 @@
-**01/28/2015** Human path detector: Work on accuracy & add tool to analyze curvature of path.
+**01/28/2015** Test human pose estimation software.
 
 **01/30/2015** Adapt Calvin human pose detector or <Discriminatively trained deformable part models> parts detecting software for videos. 
 
