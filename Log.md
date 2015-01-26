@@ -1,5 +1,10 @@
 ## This is the project log, where you can track the major and minor improvements.
 
+**01/26/2015** Human pose detection software based on pictorial structures <https://github.com/leonid-pishchulin/partapp>. Paper: 
+
+Leonid Pishchulin, Micha Andriluka, Peter Gehler and Bernt Schiele Strong Appearance and Expressive Spatial Models for Human Pose Estimation In IEEE International Conference on Computer Vision (ICCV'13), Sydney, Australia, December 2013
+
+
 **01/25/2015** 
 
 Modified path-detector. Now found rectangles are compared to those found on the prevous frame. If they are close enough, the detecter person is matched to closest person on the previous frame. Centers of the boxes are highlighted for several frames, so that the movement trajectory is visible. Example videos are available at <https://www.dropbox.com/sh/kr354vxf0xgpjlq/AADVXH-0H9IhEU8E_2-wHgPwa?dl=0>. Note: results of detection are still not accurate enough.
