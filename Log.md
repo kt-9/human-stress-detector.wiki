@@ -1,9 +1,12 @@
 ## This is the project log, where you can track the major and minor improvements.
 
-**01/25/2015** Some useful link on how to improve the accuracy of HOG descriptors and train SVM classifier for it by yourself: <http://stackoverflow.com/questions/26607418/improving-accuracy-opencv-hog-people-detector>
+**01/25/2015** 
 
 Modified path-detector. Now found rectangles are compared to those found on the prevous frame. If they are close enough, the detecter person is matched to closest person on the previous frame. Centers of the boxes are highlighted for several frames, so that the movement trajectory is visible. Example videos are available at <https://www.dropbox.com/sh/kr354vxf0xgpjlq/AADVXH-0H9IhEU8E_2-wHgPwa?dl=0>. Note: results of detection are still not accurate enough.
 
+![Detected path](https://www.dropbox.com/s/99vdxipviyu5pqq/1.jpg?dl=0)
+
+Some useful link on how to improve the accuracy of HOG descriptors and train SVM classifier for it by yourself: <http://stackoverflow.com/questions/26607418/improving-accuracy-opencv-hog-people-detector>
 
 **01/22/2015** A good list of datasets for pedestrians: <https://www.cs.utexas.edu/~chaoyeh/web_action_data/dataset_list.html>
 
