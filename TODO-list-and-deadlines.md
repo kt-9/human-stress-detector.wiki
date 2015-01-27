@@ -1,6 +1,15 @@
 **01/28/2015** Test human pose estimation software.
 
-**01/30/2015** Adapt Calvin human pose detector or <Discriminatively trained deformable part models> parts detecting software for videos. 
+**01/30/2015** [?] Adapt Calvin human pose detector or <Discriminatively trained deformable part models> parts detecting software for videos. 
+
+**Yermek**: Shot videos atrium:
+
+* front view
+* rear view
+* from the above
+* 1-10 person
+
+
 
 Start testing human path detector & human pose detector
 
