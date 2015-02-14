@@ -6,6 +6,10 @@
 
  [T sticks_imgcoor] = PoseEstimStillImage(pwd, 'images', '%06d.jpg', 3, 'full', [120 25 115 125]', fghigh_params, parse_params_Buffy3and4andPascal, [], pm2segms_params, true);
 
+[T sticks_imgcoor] = PoseEstimStillImage(pwd, 'images', '%06d.jpg', 5, 'full', [805 500 51 58]', fghigh_params, parse_params_Buffy3and4andPascal, [], pm2segms_params, true);
+
+[T sticks_imgcoor] = PoseEstimStillImage(pwd, 'images', '%06d.png', 5, 'full', [1700 29 28 30]', fghigh_params, parse_params_Buffy3and4andPascal, [], pm2segms_params, true);
+
 
 **01/27/2015 TODO:** Test this <http://www.iai.uni-bonn.de/~gall/projects/ARforPose/ARforPose.html>
 
