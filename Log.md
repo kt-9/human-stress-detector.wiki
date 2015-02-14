@@ -5,7 +5,9 @@
 * Coordinates of upper body and frames are fed to the body pose estimator. 
 * Obtained frames are assembled into a .mkv video file.
 
-Here is the example (only one human is processed on the video). <https://www.dropbox.com/s/z8heo4nv6o3rt06/M1_processed.mkv?dl=0>
+Here is the example (only one human is processed on the video). It lasts 1 second, so slow down the video to see all 24 frames.
+
+<https://www.dropbox.com/s/z8heo4nv6o3rt06/M1_processed.mkv?dl=0>
 
 **01/27/2015 TODO:** Test this <http://www.iai.uni-bonn.de/~gall/projects/ARforPose/ARforPose.html>
 
