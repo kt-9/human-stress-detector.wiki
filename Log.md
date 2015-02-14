@@ -1,4 +1,11 @@
 ## This is the project log, where you can track the major and minor improvements.
+**02/14/2015** Continue testing pose estimation on single images:
+
+
+[T sticks_imgcoor] = PoseEstimStillImage(pwd, 'images', '%06d.jpg', 3, 'full', [120 25 115 125]', fghigh_params, parse_params_Buffy3and4andPascal, [], pm2segms_params, true);
+
+ [T sticks_imgcoor] = PoseEstimStillImage(pwd, 'images', '%06d.jpg', 3, 'full', [120 25 115 125]', fghigh_params, parse_params_Buffy3and4andPascal, [], pm2segms_params, true);
+
 
 **01/27/2015 TODO:** Test this <http://www.iai.uni-bonn.de/~gall/projects/ARforPose/ARforPose.html>
 
