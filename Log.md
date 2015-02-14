@@ -1,15 +1,11 @@
 ## This is the project log, where you can track the major and minor improvements.
-**02/14/2015** Continue testing pose estimation on single images:
+**02/14/2015** Continue testing pose estimation on single images. Added VideoCapture project:
 
+* Uses Hough transform to determine upper body position for frames from a video.
+* Coordinates of upper body and frames are fed to the body pose estimator. 
+* Obtained frames are assembled into a .mkv video file.
 
-[T sticks_imgcoor] = PoseEstimStillImage(pwd, 'images', '%06d.jpg', 3, 'full', [120 25 115 125]', fghigh_params, parse_params_Buffy3and4andPascal, [], pm2segms_params, true);
-
- [T sticks_imgcoor] = PoseEstimStillImage(pwd, 'images', '%06d.jpg', 3, 'full', [120 25 115 125]', fghigh_params, parse_params_Buffy3and4andPascal, [], pm2segms_params, true);
-
-[T sticks_imgcoor] = PoseEstimStillImage(pwd, 'images', '%06d.jpg', 5, 'full', [805 500 51 58]', fghigh_params, parse_params_Buffy3and4andPascal, [], pm2segms_params, true);
-
-[T sticks_imgcoor] = PoseEstimStillImage(pwd, 'images', '%06d.png', 5, 'full', [1700 29 28 30]', fghigh_params, parse_params_Buffy3and4andPascal, [], pm2segms_params, true);
-
+Here is the example (only one human is processed on the video). <https://www.dropbox.com/s/z8heo4nv6o3rt06/M1_processed.mkv?dl=0>
 
 **01/27/2015 TODO:** Test this <http://www.iai.uni-bonn.de/~gall/projects/ARforPose/ARforPose.html>
 
