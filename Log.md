@@ -1,4 +1,5 @@
 ## This is the project log, where you can track the major and minor improvements.
+**02/15/2015** Continue testing our small dataset for pose estimation on single images. Since there were several people on the video, it was decided to pick the largest one
 **02/14/2015** Continue testing pose estimation on single images. Added VideoCapture project:
 
 * Uses Hough transform to determine upper body position for frames from a video.
