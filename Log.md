@@ -1,4 +1,10 @@
 ### This is the project log, where you can track the major and minor improvements.
+
+**03/11/2015** Finally moved code from OpenCV to Matlab. Applied to a new video. Pose detector is applied to every 5th frame. <https://www.dropbox.com/s/uyelz7ewl48lg3g/3_sec_proc_2.avi?dl=0>
+
+
+**03/02/2015** Attempting to improve the accuracy of human pose detector by foreground extraction using background subtraction technique applied to a video. Movement of the camera is crucial, and even slight movement in camera leads to noise. Subtracted background: <https://www.dropbox.com/s/p45jcx3eswxv703/MVI_0872.MOV.avi_mask.avi?dl=0>
+
 **02/15/2015** Continue testing our small dataset for pose estimation on single images. Since there were several people on the video, it was decided to pick and focus the pose estimation on the largest one. The folder <https://www.dropbox.com/sh/hy1bgivsrt9meyl/AAAIYNMWvAUPbR8OoJOThxJja?dl=0> contains short processed videos with pose detection applied.
 
 **02/14/2015** Continue testing pose estimation on single images. Added VideoCapture project:
